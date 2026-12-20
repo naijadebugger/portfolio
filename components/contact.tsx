@@ -10,17 +10,28 @@ export function Contact() {
       className="border-t border-border px-5 py-24 md:px-10 md:py-32"
     >
       <div className="mx-auto flex max-w-6xl flex-col gap-12">
-        <Reveal>
-          <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
-            <span aria-hidden="true">/</span>contact
-          </p>
-          <h2
-            id="contact-title"
-            className="mt-6 max-w-4xl font-serif text-5xl leading-[1] text-balance md:text-7xl"
-          >
-            Open to internships, collaborations and good conversations.
-          </h2>
-        </Reveal>
+    <Reveal>
+  <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
+    <span aria-hidden="true">/</span>contact
+  </p>
+  <h2
+    id="contact-title"
+    className="mt-6 max-w-4xl font-serif text-5xl leading-[1.05] text-balance md:text-7xl"
+  >
+    I&apos;m open to opportunities to build, contribute, collaborate and make a difference.
+  </h2>
+  <div className="mt-8 flex max-w-2xl flex-col gap-5 text-lg leading-relaxed text-muted-foreground md:text-xl">
+    <p>
+      Whether it&apos;s a software engineering role, an internship, a meaningful project, a
+      volunteer initiative, a tech talk or a conversation about using technology for positive
+      change, I&apos;d be glad to connect.
+    </p>
+    <p>
+      Open to remote, hybrid and on-site opportunities, collaborations and community-driven
+      initiatives.
+    </p>
+  </div>
+</Reveal>
 
         <Reveal delay={100}>
           <a

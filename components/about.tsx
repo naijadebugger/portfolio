@@ -21,15 +21,15 @@ export function About() {
               I&apos;m <strong className="font-medium">{profile.name}</strong>, a frontend developer
               and third-year Computer Science student at the {profile.education.school}.{' '}
               <span className="text-muted-foreground">
-                NaijaDebugger is the name I build and write under — a personal developer identity, not
+                NaijaDebugger is the name I build and write under - a personal developer identity, not
                 a company or an agency.
               </span>
             </p>
             <p className="text-muted-foreground">
               My work so far has centred on the frontend: turning designs into accessible, responsive
               interfaces and caring about the details people feel but rarely notice. I&apos;m now
-              deliberately expanding into backend development and AI/ML, so I can understand — and
-              build — the whole system, not just the surface.
+              deliberately expanding into backend development and AI/ML, so I can understand - and
+              build - the whole system, not just the surface.
             </p>
           </div>
         </Reveal>
