@@ -10,7 +10,9 @@ export const profile = {
   name: 'Chibuikem Victor Ugwu',
   firstName: 'Chibuikem',
   brand: 'NaijaDebugger',
-  role: 'Frontend Developer | Exploring Backend Engineering & AI/ML',
+  role: 'Frontend Developer | Aspiring AI Software Engineer & Cloud Engineer',
+  shortRole: 'Frontend Developer',
+  aspiringRole: 'Aspiring AI & Cloud Engineer',
   location: 'Enugu, Nigeria',
   email: 'cvictorugwu@gmail.com',
 
@@ -56,6 +58,7 @@ export const navLinks = [
   { label: 'Certifications', href: '#certifications' },
   { label: 'Contact', href: '#contact' },
 ]
+
 export type Project = {
   year: string
   title: string
@@ -68,24 +71,24 @@ export type Project = {
 export const projects: Project[] = [
   {
     year: '2026',
-    title: 'NaijaDebugger Portfolio',
-    summary:
-      'My personal developer portfolio, bringing together my experience, projects, technical interests and ongoing development journey.',
-    stack: ['Next.js', 'TypeScript', 'Tailwind CSS'],
-    links: [
-      {
-        label: 'GitHub',
-        href: 'https://github.com/naijadebugger/naijadebugger',
-      },
-    ],
-  },
-  {
-    year: '2026',
     title: 'Creatorum',
     summary:
-      'A frontend development project. Explore the repository to see the implementation and technologies used.',
-    stack: ['Frontend Development', 'React', 'TypeScript'],
+      'A creator-audience platform concept connecting content creators with audiences through digital and physical products, mentorships, events and fundraising campaigns. Originally built with React, Vite and TypeScript, and rebuilt with Next.js to explore a different architecture.',
+    stack: [
+      'React',
+      'Next.js',
+      'TypeScript',
+      'Vite',
+      'Tailwind CSS',
+      'Supabase',
+      'TanStack Query',
+      'Zustand',
+    ],
     links: [
+      {
+        label: 'Live',
+        href: 'https://creatorum.vercel.app',
+      },
       {
         label: 'GitHub',
         href: 'https://github.com/naijadebugger/creatorum',
@@ -94,10 +97,44 @@ export const projects: Project[] = [
   },
   {
     year: '2026',
+    title: 'ServiceConnect Nigeria',
+    summary:
+      'A digital marketplace connecting local communities with artisans (Nanocodes capstone). As Frontend Team Lead and repository owner, I coordinated feature branches, reviewed pull requests, maintained shared design tokens and built reusable components across customer, artisan and admin dashboards.',
+    stack: ['HTML5', 'CSS3', 'JavaScript', 'Git', 'GitHub'],
+    links: [
+      {
+        label: 'Live',
+        href: 'https://service-connect-nigeria.vercel.app',
+      },
+      {
+        label: 'GitHub',
+        href: 'https://github.com/naijadebugger/service-connect-nigeria',
+      },
+    ],
+  },
+  {
+    year: '2026',
+    title: 'Shopco',
+    summary:
+      'A responsive fashion e-commerce frontend featuring product discovery, category browsing, variant selection, fuzzy search with Fuse.js, shopping cart management and checkout flows using React Context for shared state.',
+    stack: ['React', 'JavaScript', 'Vite', 'Tailwind CSS', 'React Router', 'TanStack Query', 'Fuse.js'],
+    links: [
+      {
+        label: 'Live',
+        href: 'https://shopco-storefront.vercel.app',
+      },
+      {
+        label: 'GitHub',
+        href: 'https://github.com/naijadebugger/shopco-storefront',
+      },
+    ],
+  },
+  {
+    year: '2026',
     title: 'Product CRUD REST API',
     summary:
-      'A backend development exercise using Express.js to manage product records through create, read, update and delete operations. Uses in-memory storage.',
-    stack: ['JavaScript', 'Node.js', 'Express.js', 'REST API'],
+      'A RESTful backend API built with Node.js and Express.js to manage product records through create, read, update and delete operations. Includes structured routes, JSON responses and request/response testing with Postman.',
+    stack: ['JavaScript', 'Node.js', 'Express.js', 'REST API', 'Postman'],
     links: [
       {
         label: 'GitHub',
@@ -109,8 +146,8 @@ export const projects: Project[] = [
     year: '2026',
     title: 'Machine Learning Practical Exercises',
     summary:
-      'A collection of practical learning exercises exploring customer segmentation with K-Means, PCA, data preprocessing and a basic perceptron implementation.',
-    stack: ['Python', 'NumPy', 'Machine Learning'],
+      'Hands-on exercises covering K-Means clustering for customer segmentation, PCA dimensionality reduction on the Iris dataset, data cleaning and missing-value handling, and a single-layer perceptron for an AND logic gate using NumPy.',
+    stack: ['Python', 'NumPy', 'Pandas', 'Scikit-learn'],
     links: [
       {
         label: 'GitHub',
@@ -118,61 +155,113 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    year: '2026',
+    title: 'NaijaDebugger Portfolio',
+    summary:
+      'My personal developer portfolio, bringing together my experience, projects, leadership roles, technical interests and ongoing development journey.',
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+    links: [
+      {
+        label: 'GitHub',
+        href: 'https://github.com/naijadebugger/naijadebugger',
+      },
+    ],
+  },
 ]
+
+export type TimelineImage = {
+  src: string
+  alt: string
+  caption?: string
+  type?: 'image' | 'video'
+  poster?: string
+  fit?: 'cover' | 'contain'
+}
 
 export type TimelineEntry = {
   period: string
   title: string
   org: string
   points: string[]
+  images?: TimelineImage[]
   placeholder?: boolean
 }
 
 export const experience: TimelineEntry[] = [
   {
-    period: '2026',
+    period: '2024 – Present',
+    title: 'B.Sc. Computer Science',
+    org: 'University of Nigeria, Nsukka',
+    points: [
+      'Currently in Year 3 (300 Level).',
+      'Pursuing a Bachelor of Science degree in Computer Science.',
+      'Expected graduation: 2028.',
+    ],
+  },
+  {
+    period: 'January 2025 – December 2025 · On-site',
+    title: 'Frontend Development Trainee',
+    org: 'Nanocodes Programming Limited',
+    points: [
+      'Completed on-site, hands-on training in frontend web development.',
+      'Built responsive user interfaces using HTML, CSS, JavaScript, TypeScript, React and Tailwind CSS.',
+      'Used Git and GitHub for version control and project collaboration.',
+    ],
+    images: [
+      {
+        src: '/images/nanocodes/nanocodes-frontend-certificate.jpg',
+        alt: 'Nanocodes Programming Limited Frontend Development certificate awarded to Chibuikem Victor Ugwu',
+        caption: 'Frontend Development Certificate · 2026',
+        fit: 'contain',
+      },
+    ],
+  },
+  {
+    period: 'June 15th 2026 - October 15th 2026',
     title: 'Frontend Development Intern',
     org: 'Aid for Rural Education Access Initiative (AREAi)',
     points: [
-      'Contributed to frontend development activities on web application projects.',
-      'Worked with React, JavaScript and TypeScript.',
-      'Used HTML, CSS and Tailwind CSS within the frontend development workflow.',
-      'Gained experience contributing to software development activities.',
+      'Contributed to the development of user-facing web application features.',
+      'Worked with React, JavaScript, TypeScript and Tailwind CSS.',
+      'Used Vite and Git/GitHub within the development workflow.',
+      'Collaborated with other developers on frontend implementation and interface improvements.',
     ],
   },
   {
-    period: 'November 2026 – Present',
+    period: 'October 30th 2026 – February 10th 2027 (Expected)',
     title: 'Backend Development Trainee',
-    org: 'TS Academy - Aurora Cohort',
+    org: 'TS Academy – Aurora Cohort',
     points: [
-      'Expected graduation: February 10 2027.',
-      'Currently undertaking structured backend development training.',
+      'Undertaking structured training in backend development.',
       'Learning server-side development with Node.js and Express.js.',
-      'Practising REST API development and CRUD operations.',
-      'Learning Git, GitHub and database fundamentals.',
-      'Exploring MongoDB.',
+      'Building REST APIs and practising CRUD operations.',
+      'Working with Git, GitHub and database fundamentals.',
+      'Currently exploring MongoDB and data persistence.',
     ],
   },
   {
-    period: '2026 – Present',
+    period: 'November 2nd 2026 – January 29th 2027 (Expected)',
     title: 'AI & Machine Learning Trainee',
-    org: 'Tech4Youth initiative - TechQuest STEM Academy',
+    org: 'Tech4Youth – TechQuest STEM Academy',
     points: [
-      'Expected graduation: February 2027.',
       'Participating in the Advanced ICT Skills Training Programme under the AI and Machine Learning track.',
-      'Exploring data preprocessing, data cleaning and missing-value handling.',
-      'Practising K-Means clustering and Principal Component Analysis.',
+      'Practising data cleaning, preprocessing and missing-value handling.',
+      'Exploring K-Means clustering and Principal Component Analysis.',
       'Implemented a basic perceptron for an AND logic gate using Python and NumPy.',
     ],
-  },
-  {
-    period: '2024 – Present',
-    title: 'Computer Science Undergraduate',
-    org: 'University of Nigeria, Nsukka',
-    points: [
-      'Expected graduation: 2028.',
-      'Studying towards a Bachelor of Science degree in Computer Science.',
-      'Currently in Year 3 (300 Level).',
+    images: [
+      {
+        src: '/images/tech4youth-ai-ml/unsupervised-learning.JPG',
+        alt: 'Unsupervised learning presentation slide and hands-on machine learning session at Tech4Youth',
+        caption: 'Unsupervised learning · Hands-on ML',
+      },
+      {
+        src: '/images/tech4youth-ai-ml/kmeans-clusters.png', // <-- match exact filename & extension
+        alt: 'Age vs Family Size K-Means clustering scatter plot from customer segmentation model on GitHub',
+        caption: 'K-Means clustering',
+        fit: 'contain',
+      },
     ],
   },
 ]
@@ -221,13 +310,26 @@ export const skills = {
 
 export const community: TimelineEntry[] = [
   {
-    period: '2026 – Present',
-    title: 'Technical Lead',
-    org: 'Google Developer Groups on Campus - UNN',
+    period: '13–14 November 2026',
+    title: 'Volunteer',
+    org: 'SWIS Africa – SWIS Hub Pop-Up Innovation Labs',
     points: [
-      'Contribute to developer community activities and technical engagement.',
-      'Participate in technology events and opportunities for student learning and collaboration.',
-      'A member of the organising team for Nsukka edition of DevFest 2026.',
+      'Volunteered during the SWIS Hub Pop-Up Innovation Labs at the University of Nigeria, Nsukka.',
+      'Supported event logistics including sorting and preparing participant lanyards, badges and printed materials.',
+      'Assisted with setting up presentation and projector equipment and managing event supplies.',
+      'Contributed to the smooth delivery of a STEM learning programme focused on AI, Machine Learning and Data Science.',
+    ],
+    images: [
+      {
+        src: '/images/swis-hub/lanyard-prep.JPG',
+        alt: 'Sorting participant lanyards, badges and printed materials with fellow SWIS Hub volunteers',
+        caption: 'Preparing participant kits',
+      },
+      {
+        src: '/images/swis-hub/av-setup.jpg',
+        alt: 'Setting up projector and presentation equipment during the SWIS Hub Pop-Up Innovation Labs',
+        caption: 'AV & projector setup',
+      },
     ],
   },
   {
@@ -237,16 +339,21 @@ export const community: TimelineEntry[] = [
     points: [
       'Participated in the Millennium Fellowship with a focus on Sustainable Development Goal 4: Quality Education.',
       'Engaged with ideas around educational access, student development and practical learning opportunities.',
+      'Connected directly to the work being developed through the UNN Practical Systems Lab (see Leadership & Initiatives above).',
     ],
-  },
-  {
-    period: 'In Development',
-    title: 'Initiator / Lead',
-    org: 'UNN Practical Systems Lab',
-    points: [
-      'Initiated a student-led effort to encourage practical learning and peer knowledge-sharing among Computer Science students.',
-      'Developing the initiative around networking, Linux, databases and system administration.',
-      'Working towards creating opportunities for practical exploration beyond classroom theory.',
+images: [
+      {
+        src: '/images/millennium-fellowship/session.jpg',
+        alt: 'Millennium Fellowship Class of 2026 cohort session at the University of Nigeria, Nsukka',
+        caption: 'Cohort session · SDG 4',
+        // fit: 'contain',
+      },
+      {
+        src: '/images/millennium-fellowship/whiteboard.JPG',
+        alt: 'Whiteboard notes from a Millennium Fellowship reflection session',
+        caption: 'Session notes & planning',
+        // fit: 'contain',
+      },
     ],
   },
 ]
@@ -272,7 +379,6 @@ export const socials = [
     label: 'Facebook',
     href: 'https://facebook.com/naijadebugger',
   },
-
 ]
 
 export const leadership: TimelineEntry[] = [
@@ -285,6 +391,20 @@ export const leadership: TimelineEntry[] = [
       'Participate in organising technical learning opportunities and community activities.',
       'Worked as part of the organising team for DevFest Nsukka 2026.',
     ],
+    images: [
+      {
+        src: '/images/gdg-unn/technical-lead.PNG',
+        alt: 'GDG On Campus UNN Core Team graphic featuring Chibuikem Ugwu as Technical Lead',
+        caption: 'Technical Lead · GDG UNN',
+        fit: 'contain',
+      },
+      {
+        src: '/images/gdg-unn/core-team.PNG',
+        alt: 'GDG On Campus UNN Core Team announcement listing Chibuikem Ugwu as Technical Lead',
+        caption: 'GDGoC UNN Core Team',
+        fit: 'contain',
+      },
+    ],
   },
   {
     period: 'In Development',
@@ -295,9 +415,22 @@ export const leadership: TimelineEntry[] = [
       'Developing practical learning activities around networking, Linux, databases and system administration.',
       'Working towards creating opportunities for students to explore practical computing beyond classroom theory.',
     ],
+    images: [
+      {
+        src: '/images/practical-systems-lab/lab-demo.mp4',
+        type: 'video',
+        poster: '/images/practical-systems-lab/session-1.jpg',
+        alt: 'Demo clip from a UNN Practical Systems Lab session',
+        caption: 'Hands-on lab walkthrough',
+      },
+      {
+        src: '/images/practical-systems-lab/session-1.jpg',
+        alt: 'Students collaborating during a UNN Practical Systems Lab session',
+        caption: 'Lab session & peer learning',
+      },
+    ],
   },
 ]
-
 
 export type Certification = {
   title: string
@@ -309,5 +442,32 @@ export type Certification = {
 }
 
 export const certifications: Certification[] = [
-  // Add certificates when officially issued.
+  {
+    title: 'Frontend Development',
+    issuer: 'Nanocodes',
+    year: '2026',
+    description: 'Training',
+    credentialUrl: '/certificates/frontend-development/nanocodes-frontend.pdf',
+  },
+  {
+    title: 'AZ-900: Cloud Computing',
+    issuer: 'Microsoft',
+    year: '2026',
+    description: 'Cloud',
+    credentialUrl: '/certificates/cloud-computing/az900-cloud-computing.pdf',
+  },
+  {
+    title: 'NACOS 2025 Hackathon',
+    issuer: 'NACOS UNN',
+    year: '2025',
+    description: 'Hackathon',
+    credentialUrl: '/certificates/hackathons/nacos-2025-hackathon.pdf',
+  },
+  {
+    title: 'NAFEST 2026 Career Centre',
+    issuer: 'NAFEST 2026',
+    year: '2026',
+    description: 'Event',
+    credentialUrl: '/certificates/event-certificates/nafest-2026-career-centre.png',
+  },
 ]

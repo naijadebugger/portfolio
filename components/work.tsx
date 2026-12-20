@@ -10,7 +10,7 @@ export function Work() {
       id="work"
       label="work"
       title={<>Selected work</>}
-      intro="A small, honest selection — things I have built, and space for what comes next."
+      intro="A small, honest selection - things I have built, and space for what comes next."
     >
       <ol className="flex flex-col">
         {projects.map((project, i) => (

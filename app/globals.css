@@ -8,6 +8,7 @@
   --font-sans: var(--font-geist), 'Geist', 'Geist Fallback', system-ui, sans-serif;
   --font-serif: var(--font-instrument), 'Instrument Serif', Georgia, serif;
 
+  --color-brand: var(--brand);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -32,9 +33,35 @@
   --radius-xl: calc(var(--radius) * 1.4);
 }
 
-/* Single, intentional dark palette: near-black, charcoal, off-white, grey. */
+/* Warm light theme */
 :root {
+  color-scheme: light;
+  --brand: #007a3d;
+  --background: oklch(0.972 0.008 85);
+  --foreground: oklch(0.18 0.006 85);
+  --card: oklch(0.945 0.009 85);
+  --card-foreground: oklch(0.18 0.006 85);
+  --popover: oklch(0.945 0.009 85);
+  --popover-foreground: oklch(0.18 0.006 85);
+  --primary: oklch(0.18 0.006 85);
+  --primary-foreground: oklch(0.972 0.008 85);
+  --secondary: oklch(0.92 0.009 85);
+  --secondary-foreground: oklch(0.18 0.006 85);
+  --muted: oklch(0.92 0.009 85);
+  --muted-foreground: oklch(0.45 0.008 85);
+  --accent: oklch(0.9 0.01 85);
+  --accent-foreground: oklch(0.18 0.006 85);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.18 0.006 85 / 12%);
+  --input: oklch(0.18 0.006 85 / 16%);
+  --ring: oklch(0.45 0.008 85);
+  --radius: 0.375rem;
+}
+
+/* Editorial dark theme */
+.dark {
   color-scheme: dark;
+  --brand: #007a3d;
   --background: oklch(0.155 0.003 85);
   --foreground: oklch(0.93 0.008 85);
   --card: oklch(0.195 0.003 85);
@@ -53,7 +80,6 @@
   --border: oklch(0.93 0.008 85 / 11%);
   --input: oklch(0.93 0.008 85 / 15%);
   --ring: oklch(0.66 0.006 85);
-  --radius: 0.375rem;
 }
 
 @layer base {
@@ -65,7 +91,7 @@
     scroll-padding-top: 5rem;
   }
   body {
-    @apply bg-background text-foreground font-sans;
+    @apply bg-background text-foreground font-sans transition-colors duration-300;
   }
   ::selection {
     background: var(--foreground);

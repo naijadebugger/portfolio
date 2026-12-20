@@ -28,8 +28,8 @@ export function About() {
             <p className="text-muted-foreground">
               My work so far has centred on the frontend: turning designs into accessible, responsive
               interfaces and caring about the details people feel but rarely notice. I&apos;m now
-              deliberately expanding into backend development and AI/ML, so I can understand - and
-              build - the whole system, not just the surface.
+              deliberately expanding into backend development and AI/ML, so I can understand and
+              build the whole system, not just the surface.
             </p>
           </div>
         </Reveal>
@@ -39,6 +39,7 @@ export function About() {
             <div className="relative aspect-[4/5] overflow-hidden rounded-md border border-border bg-card sm:col-span-2">
               <Image
                 src="/portrait.jpg"
+                
                 alt={profile.name}
                 fill
                 className="object-cover object-top"

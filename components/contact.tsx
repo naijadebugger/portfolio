@@ -1,5 +1,6 @@
 import { ArrowUpRight, ArrowUp } from 'lucide-react'
 import { profile, socials } from '@/lib/content'
+import { BrandLogo } from './brand-logo'
 import { Reveal } from './reveal'
 
 export function Contact() {
@@ -10,28 +11,28 @@ export function Contact() {
       className="border-t border-border px-5 py-24 md:px-10 md:py-32"
     >
       <div className="mx-auto flex max-w-6xl flex-col gap-12">
-    <Reveal>
-  <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
-    <span aria-hidden="true">/</span>contact
-  </p>
-  <h2
-    id="contact-title"
-    className="mt-6 max-w-4xl font-serif text-5xl leading-[1.05] text-balance md:text-7xl"
-  >
-    I&apos;m open to opportunities to build, contribute, collaborate and make a difference.
-  </h2>
-  <div className="mt-8 flex max-w-2xl flex-col gap-5 text-lg leading-relaxed text-muted-foreground md:text-xl">
-    <p>
-      Whether it&apos;s a software engineering role, an internship, a meaningful project, a
-      volunteer initiative, a tech talk or a conversation about using technology for positive
-      change, I&apos;d be glad to connect.
-    </p>
-    <p>
-      Open to remote, hybrid and on-site opportunities, collaborations and community-driven
-      initiatives.
-    </p>
-  </div>
-</Reveal>
+        <Reveal>
+          <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
+            <span aria-hidden="true">/</span>contact
+          </p>
+          <h2
+            id="contact-title"
+            className="mt-6 max-w-4xl font-serif text-5xl leading-[1.05] text-balance md:text-7xl"
+          >
+            I&apos;m open to opportunities to build, contribute, collaborate and make a difference.
+          </h2>
+          <div className="mt-8 flex max-w-2xl flex-col gap-5 text-lg leading-relaxed text-muted-foreground md:text-xl">
+            <p>
+              Whether it&apos;s a software engineering role, an internship, a meaningful project, a
+              volunteer initiative, a tech talk or a conversation about using technology for positive
+              change, I&apos;d be glad to connect.
+            </p>
+            <p>
+              Open to remote, hybrid and on-site opportunities, collaborations and community-driven
+              initiatives.
+            </p>
+          </div>
+        </Reveal>
 
         <Reveal delay={100}>
           <a
@@ -66,20 +67,18 @@ export function Contact() {
   )
 }
 
-
 export function SiteFooter() {
   return (
     <footer className="border-t border-border px-5 py-10 md:px-10">
       <div className="mx-auto max-w-6xl">
-
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-
           <div className="space-y-3">
             <a
               href="#top"
-              className="text-sm font-semibold tracking-tight hover:opacity-70 transition-opacity"
+              className="group inline-flex items-center gap-2 text-sm font-semibold tracking-tight transition-opacity hover:opacity-80"
             >
-              {profile.brand}
+              <BrandLogo className="h-7 w-7" mode="hover" />
+              <span>{profile.brand}</span>
             </a>
 
             <h2 className="font-serif text-4xl leading-none tracking-tight md:text-6xl">
@@ -103,11 +102,9 @@ export function SiteFooter() {
               aria-hidden="true"
             />
           </a>
-
         </div>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-border pt-5 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-
           <p>
             © {new Date().getFullYear()} {profile.name}
           </p>
@@ -118,12 +115,11 @@ export function SiteFooter() {
 
           <a
             href="#contact"
-            className="inline-flex items-center gap-1 hover:text-foreground transition-colors"
+            className="inline-flex items-center gap-1 transition-colors hover:text-foreground"
           >
             Get in touch
             <ArrowUpRight size={12} aria-hidden="true" />
           </a>
-
         </div>
       </div>
     </footer>
