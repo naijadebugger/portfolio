@@ -12,7 +12,7 @@ const instrument = Instrument_Serif({
 })
 
 export const metadata: Metadata = {
-  title: 'Chibuikem Victor Ugwu — NaijaDebugger · Frontend Developer',
+  title: 'Chibuikem Victor Ugwu - NaijaDebugger · Frontend Developer',
   description:
     'Portfolio of Chibuikem Victor Ugwu (NaijaDebugger), a frontend developer and Computer Science undergraduate at the University of Nigeria, Nsukka, expanding into backend development and AI/ML.',
   generator: 'v0.app',
